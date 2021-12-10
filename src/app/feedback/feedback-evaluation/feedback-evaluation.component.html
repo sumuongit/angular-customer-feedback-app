@@ -1,0 +1,83 @@
+<mat-card class="example-card mt-6" style="background-color: #d4ecdc;border: 1px solid #000000" class="naturalImage">
+
+    <mat-card-content>
+        <div class="col-12 mb-2 col-sm-6">
+            <div class="wrapper-feedback mb-2" style="display:flex;justify-content:flex-start;align-items:center;">
+                <img src="assets/images/7pack_grey.5031a6f6.png" width="50px" height="60px" style="margin-top: -65px;">
+                <!-- style="margin-left:-35px !important;" class="feedbackTitleMarginLeft"  -->
+                <span class="text-feedback">
+                    <br>
+                    <mat-card-title class="feedbackTitleFontSize"
+                        style="font-family:'Rubik Black';font-weight:normal;">
+                        Prašome įvertinti 7pack paslaugą
+                        <hr style="border-top-color: black !important; width:150px;" align="left">
+                    </mat-card-title>
+                    <span style="font-family:'Rubik';font-size:10px;font-weight:normal;">
+                        <div style="margin-top: -10px;">Vertinimo skalėje renkame žalią spalvą:</div>
+                        <div style="margin-top: 10px;">1-keiskite patiekalą; 2-reikia tobulinti; </div>
+                        <div style="margin-top: -5px;">3-vidutiniškai; 4-gerai; 5-labai gerai.</div>
+                    </span>
+                </span>
+            </div>
+        </div>
+    </mat-card-content>
+
+    <mat-divider style="border-top-color:black !important"></mat-divider>
+
+    <mat-card-content>
+        <div class="col-12 mb-2 col-sm-6">
+            <div class="mb-2">
+                <h3 style="color:black;font-family:'Roboto Mono';font-size:16px;line-height: 1.25em;width: 320px;">
+                    Pristatymas ir kurjerio aptarnavimas
+                </h3>
+                <ngb-rating [max]="5" [(rate)]="currentRate_Pristatymas" style="margin-left: -5px;">
+                    <ng-template let-fill="fill">
+                        <span class="star" [class.filled]="fill === 100" class="starFontSize"
+                            style="font-size:1.0em;"><i class="icon-7pack-driver-black" style="margin-right:5px;"></i>
+                        </span>
+                    </ng-template>
+                </ngb-rating>
+            </div>
+        </div>
+    </mat-card-content>
+
+    <mat-divider style="border-top-color:black !important"></mat-divider>
+
+    <mat-card-content>
+        <div class="col-12 mb-2 col-sm-6">
+            <div *ngFor="let dish of feedbackDishList; index as i;">
+                <div class="mb-2">
+                    <h3 style="color:black;font-family:'Roboto Mono';font-size: 16px;line-height: 1.25em; width: 320px;">
+                        {{dish.Etapo_Pavadinimas}} - {{dish.Pavadinimas}}
+                    </h3>
+                    <ngb-rating [max]="5" [(rate)]="dish.Evaluation" style="margin-left: -5px;">
+                        <ng-template let-fill="fill">
+                            <span class="star" [class.filled]="fill === 100" class="starFontSize"
+                                style="font-size:1.0em;"><i class="icon-7pack-recipe-black"
+                                    style="margin-right:5px;"></i></span>
+                        </ng-template>
+                    </ngb-rating>
+                </div>
+                <mat-divider></mat-divider>
+            </div>
+        </div>
+
+        <mat-divider style="border-top-color:black !important"></mat-divider>
+        <br>
+        <div>
+            <div class="col-12 mb-2 col-sm-6">
+                <mat-form-field style="width:100% !important;">
+                    <mat-label style="color:black;font-family:'Roboto Mono';font-size:16px; padding: 10px;">Jūsų
+                        komentarai
+                    </mat-label>
+                    <textarea matInput rows="5" cols="40" placeholder="" name="comment" [(ngModel)]="comment"
+                        style="color:black;font-family:'Roboto Mono';font-size:16px;background-color:#d1d2d4 !important; padding: 10px; margin-top: -10px; "></textarea>
+                </mat-form-field>
+            </div>
+            <div class="col-12 mb-2 col-sm-6" style="display:flex;justify-content:center;align-items:center;">
+                <button mat-raised-button (click)="submitFeedback()" style="color:#ffffff;font-family:'Roboto Mono';font-size:20px;height:40px;font-weight:normal;
+                width:175px;background-color:black !important;">VERTINTI</button>
+            </div>
+        </div>
+    </mat-card-content>
+</mat-card>

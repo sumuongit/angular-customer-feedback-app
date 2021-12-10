@@ -1,0 +1,127 @@
+ngb-rating {
+  font-size: 50px;
+  color:black;    
+  background-color: none;    
+}
+
+:focus {outline:0 !important;}
+
+.star {
+  font-size: 1.5rem;
+  color: black;
+}
+
+.filled {
+  color: green;
+}
+
+.wrapper-feedback {   
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+} 
+
+.text-feedback {
+  margin-left: 30px;    
+}
+
+@media (max-width: 1366px) {
+  .feedbackTitleMarginLeft{     
+    margin-left: -750px !important;
+  } 
+}
+
+@media (max-width: 480px) {
+  .feedbackTitleMarginLeft{
+    margin-left: -125px !important;
+  }
+  .feedbackTitleFontSize{
+    font-size: 1.10em !important;
+  }    
+  .starFontSize{
+    font-size: 0.75em !important;    
+  }
+}
+
+@media (max-width: 414px) {
+  .feedbackTitleMarginLeft{
+    margin-left: -55px !important;
+  }
+  .feedbackTitleFontSize{
+    font-size: 1.10em !important;
+  }   
+  .starFontSize{
+    font-size: 0.75em !important;
+  }
+}
+
+@media (max-width: 411px) {
+  .feedbackTitleMarginLeft{
+    margin-left: -55px !important;
+  }
+  .feedbackTitleFontSize{
+    font-size: 1.10em !important;
+  }    
+  .starFontSize{
+    font-size: 0.75em !important;
+  }
+}
+
+@media (max-width: 375px) {
+  .feedbackTitleMarginLeft{
+    margin-left: -20px !important;
+  }
+  .feedbackTitleFontSize{
+    font-size: 1.10em !important;
+  }    
+  .starFontSize{
+    font-size: 0.75em !important;
+  }
+} 
+
+@media (max-width: 360px) {
+  .feedbackTitleMarginLeft{
+    margin-left: -5px !important;
+  }
+  .feedbackTitleFontSize{
+    font-size: 1.10em !important;
+  }    
+  .starFontSize{
+    font-size: 0.75em !important;    
+  }
+}
+
+@media (max-width: 320px) {
+  .feedbackTitleMarginLeft{
+    margin-left: 0px !important;
+  }
+  .feedbackTitleFontSize{
+    font-size: 1.10em !important;
+  }
+  .starFontSize{
+    font-size: 0.75em !important;
+  }
+}
+
+@media (max-width: 280px) {  
+  .feedbackTitleMarginLeft{
+    margin-left: 0px !important;
+  }
+  .feedbackTitleFontSize{
+    font-size: 1.10em !important;
+  }    
+  .starFontSize{
+    font-size: 0.75em !important;
+  }
+}
+
+.naturalImage{
+  background-image: url('../../../assets/images/pic.png');
+  background-repeat: no-repeat;
+  /* background-attachment: fixed; */
+  background-position: bottom right;  
+  background-size:100pt;
+}
+
+

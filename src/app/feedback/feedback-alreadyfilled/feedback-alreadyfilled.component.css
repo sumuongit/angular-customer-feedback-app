@@ -1,0 +1,113 @@
+@media (max-width: 1920px) {   
+  .middleLogoSize{
+    width: 200px;
+    height: 210px;
+  } 
+}
+
+@media (max-width: 1680px) {   
+  .middleLogoSize{
+    width: 200px;
+    height: 210px;
+  } 
+}
+
+@media (max-width: 1440px) {   
+  .middleLogoSize{
+    width: 200px;
+    height: 210px;
+  } 
+}
+
+@media (max-width: 1366px) {   
+  .middleLogoSize{
+    width: 200px;
+    height: 210px;
+  } 
+}
+
+@media (max-width: 1280px) {   
+  .middleLogoSize{
+    width: 200px;
+    height: 210px;
+  } 
+}
+
+@media (max-width: 480px) {   
+  .feedbackTitleFontSize{
+    font-size: 0.90em !important;
+  } 
+  .middleLogoSize{
+    width: 75px;
+    height: 85px;
+  } 
+}
+
+@media (max-width: 414px) {   
+  .feedbackTitleFontSize{
+    font-size: 0.90em !important;
+  }  
+  .middleLogoSize{
+    width: 75px;
+    height: 85px;
+  } 
+}
+
+@media (max-width: 411px) {    
+  .feedbackTitleFontSize{
+    font-size: 0.90em !important;
+  }   
+  .middleLogoSize{
+    width: 75px;
+    height: 85px;
+  } 
+}
+
+@media (max-width: 375px) {   
+  .feedbackTitleFontSize{
+    font-size: 0.90em !important;
+  }   
+  .middleLogoSize{
+    width: 75px;
+    height: 85px;
+  } 
+} 
+
+@media (max-width: 360px) {   
+  .feedbackTitleFontSize{
+    font-size: 0.90em !important;
+  } 
+  .middleLogoSize{
+    width: 75px;
+    height: 85px;
+  } 
+}
+
+@media (max-width: 320px) {    
+  .feedbackTitleFontSize{
+    font-size: 0.90em !important;
+  }   
+  .middleLogoSize{
+    width: 75px;
+    height: 85px;
+  } 
+}
+
+@media (max-width: 280px) {     
+  .feedbackTitleFontSize{
+    font-size: 0.90em !important;
+  }   
+  .middleLogoSize{
+    width: 75px;
+    height: 85px;
+  } 
+}
+
+.naturalImage{
+  background-image: url('../../../assets/images/pic.png');
+  background-repeat: no-repeat;
+  /* background-attachment: fixed; */
+  background-position: bottom right;  
+  background-size:100pt;
+}
+
