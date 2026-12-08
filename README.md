@@ -131,9 +131,9 @@ ng-feedback-app/
 Clone the repository:
 
 ```bash
-git clone https://github.com/sumuongit/ng-feedback-app.git
+git clone https://github.com/sumuongit/angular-customer-feedback-app.git
 
-cd ng-feedback-app
+cd angular-customer-feedback-app
 ```
 
 Install dependencies:
